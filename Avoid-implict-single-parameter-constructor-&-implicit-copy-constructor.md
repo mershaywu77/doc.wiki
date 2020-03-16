@@ -1,4 +1,4 @@
-using **explicit** for such constructor if required or make them private if not required.
+using **explicit** for such constructor if required or make them **private ** if not required.
 
 `class AClass{`
 `public:`
